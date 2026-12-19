@@ -1,0 +1,140 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Una Navidad especial 🎄</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- BIENVENIDA -->
+  <section id="welcome" class="welcome">
+    <div class="sky">
+      <span class="moon">☾</span>
+      <span class="star star-1">✦</span>
+      <span class="star star-2">✧</span>
+      <span class="star star-3">✦</span>
+      <span class="star star-4">✧</span>
+      <span class="star star-5">✦</span>
+      <span class="star star-6">✧</span>
+      <span class="star star-7">✦</span>
+    </div>
+
+    <div class="welcome-content">
+      <div class="welcome-decoration">✧･ﾟ: *✧･ﾟ:* 🎄 *:･ﾟ✧*:･ﾟ✧</div>
+
+      <h1 class="welcome-subtitle">Holaa Silvis, F tiene</h1>
+      <h1>algo para ti</h1>
+
+      <p class="welcome-text">
+        He preparado algo especial para ti.<br>
+        24 pequeños regalos, uno para cada día.
+      </p>
+
+      <div class="magical-scene">
+
+        <div class="pine-tree tree-left">
+          <span class="tree-star">⭐</span>
+          <i></i><i></i><i></i>
+          <span class="tree-trunk"></span>
+        </div>
+
+        <div class="pine-tree tree-right">
+          <span class="tree-star">⭐</span>
+          <i></i><i></i><i></i>
+          <span class="tree-trunk"></span>
+        </div>
+
+        <div class="house-scene">
+          <div class="chimney"></div>
+          <div class="smoke smoke-one">☁</div>
+          <div class="smoke smoke-two">☁</div>
+
+          <div class="roof"></div>
+          <div class="roof-snow"></div>
+
+          <div class="house">
+            <div class="window window-left"><span></span></div>
+            <div class="window window-right"><span></span></div>
+            <div class="door"><span></span></div>
+            <div class="garland">✦ ❄ ✦ ❄ ✦</div>
+          </div>
+
+          <button id="enterHouse" class="house-button" aria-label="Entrar a la casita">
+            <span class="door-knock">ENTRAR</span>
+          </button>
+        </div>
+
+        <div class="scene-present present-left">🎁</div>
+        <div class="scene-present present-right">🎁</div>
+        <div class="snow-hill"></div>
+      </div>
+
+      <p class="click-text">♡ Toca la casita para descubrir tu sorpresa ♡</p>
+      <p class="welcome-footer">Preparado con mucho cariño para ti ✨</p>
+    </div>
+  </section>
+
+  <!-- CALENDARIO -->
+  <main id="calendarScreen" class="calendar-screen hidden">
+    <header class="calendar-header">
+      <p class="eyebrow">Una sorpresa para cada día</p>
+      <h1>Calendario de Adviento</h1>
+      <p class="calendar-description">
+        Abre cada regalito y descubre el mensaje que tengo para ti. ♡
+      </p>
+
+      <div class="progress-area">
+        <div class="progress-info">
+          <span>Regalitos descubiertos</span>
+          <span id="counter">0 / 24</span>
+        </div>
+        <div class="progress-track">
+          <div id="progress" class="progress-fill"></div>
+        </div>
+      </div>
+    </header>
+
+    <section id="calendar" class="calendar-grid"></section>
+
+    <p class="calendar-footer">
+      Que esta Navidad esté llena de momentos bonitos. ✨
+    </p>
+  </main>
+
+  <!-- VENTANA DEL REGALO -->
+  <div id="modal" class="modal hidden">
+    <div class="letter">
+      <button id="close" class="close-button" aria-label="Cerrar">×</button>
+
+      <div class="pink-village">
+        <div class="village-moon">☾</div>
+        <span class="village-star one">✦</span>
+        <span class="village-star two">✧</span>
+        <span class="village-star three">✦</span>
+        <span class="village-star four">✧</span>
+        <div class="pink-house left"></div>
+        <div class="pink-house center"></div>
+        <div class="pink-house right"></div>
+        <div class="village-ground"></div>
+      </div>
+
+      <div id="giftIcon" class="gift-icon">🎁</div>
+      <p id="dayLabel" class="day-label">Día 1</p>
+      <h2 id="messageTitle">Un mensaje para ti</h2>
+      <p id="messageText" class="message-text"></p>
+
+      <button id="continue" class="continue-button">
+        Seguir descubriendo ♡
+      </button>
+    </div>
+  </div>
+
+  <!-- NIEVE -->
+  <div id="snow" class="snow-container"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
